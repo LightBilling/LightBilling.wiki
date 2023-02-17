@@ -1,5 +1,5 @@
 <details>
-<summary><b>Heading<b></summary>
+<summary><h1>Heading</h1></summary>
 <!--All you need is a blank line-->
 
     + markdown list 1
