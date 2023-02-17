@@ -1,20 +1,9 @@
 <details>
-<summary>How do I dropdown?</summary>
-<br>
-# This is how you dropdown.
-</details>
+<summary>Heading</summary>
+<!--All you need is a blank line-->
 
-<details>
-<summary>How do I dropdown?</summary>
-<br>
-This is how you dropdown.
-</details>
-
-<details>
-<summary>How do I dropdown?</summary>
-<details>
-<summary>How do I dropdown?</summary>
-<br>
-This is how you dropdown.
-</details>
+    + markdown list 1
+        + nested list 1
+        + nested list 2
+    + markdown list 2
 </details>
